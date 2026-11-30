@@ -1,4 +1,5 @@
 {
+  "worktrees": { "directory": "~/tmp/trees/" },
   "zoom": 1.0,
   "sounds": {
     "enabled": false
