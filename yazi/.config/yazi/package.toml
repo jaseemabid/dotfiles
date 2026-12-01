@@ -24,11 +24,6 @@ rev = "1ef5fe0"
 hash = "558bbb58e3dd36d488280a8f10e7b904"
 
 [[plugin.deps]]
-use = "yazi-rs/plugins:toggle-pane"
-rev = "1ef5fe0"
-hash = "5b2fbef7d1513ce38ff72623a071a5e"
-
-[[plugin.deps]]
 use = "Lil-Dank/lazygit"
 rev = "e73fd74"
 hash = "6ea5f37c7f219671ec504cb8311f889d"

@@ -45,8 +45,13 @@ desc = "Zoom out hovered file"
 
 [[mgr.prepend_keymap]]
 on = "t"
-run = "plugin toggle-pane min-preview"
-desc = "Show or hide the preview pane"
+run = "plugin preview-cycle layout"
+desc = "Cycle preview: normal, hidden, maximized"
+
+[[mgr.prepend_keymap]]
+on = "b"
+run = "plugin preview-cycle renderer"
+desc = "Cycle preview renderer"
 
 [[mgr.prepend_keymap]]
 on = "u"
