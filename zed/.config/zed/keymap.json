@@ -33,7 +33,7 @@
       "space y l": ["task::Spawn", { "task_name": "Copy zed:// link" }], // Local file + line + column
 
       // Copy absolute and relative file paths
-      "space y P": "workspace::CopyPath",
+      "space y y": "workspace::CopyPath",
       "space y p": "workspace::CopyRelativePath",
 
       // Copy git permalink
@@ -54,5 +54,13 @@
       "g r i": null,
       "g r a": null,
     },
+  },
+  {
+    "context": "Workspace",
+    "bindings": { "ctrl-b": "command_palette::Toggle" },
+  },
+  {
+    "context": "Workspace",
+    "unbind": { "cmd-shift-p": "command_palette::Toggle" },
   },
 ]
