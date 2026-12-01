@@ -8,10 +8,19 @@ group = "file"
 url = "*.{html,htm}"
 run = 'piper -- w3m -T text/html -dump "$1"'
 
+[[plugin.prepend_previewers]]
+url = "*.{csv,tsv,parquet,duckdb}"
+run = "duckdb"
+
 # Bat for all text files not matched by one of the rules above
 [[plugin.prepend_previewers]]
 mime = "text/*"
 run = 'piper -- bat --plain --color=always --paging=never --terminal-width="$w" "$1"'
+
+[[plugin.prepend_preloaders]]
+url = "*.{csv,tsv,parquet}"
+run = "duckdb"
+multi = false
 
 [[plugin.prepend_fetchers]]
 group = "file"

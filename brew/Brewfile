@@ -43,6 +43,9 @@ brew "diff-so-fancy"
 # File comparison utilities
 brew "diffutils"
 
+# SQL engine for Yazi data previews
+brew "duckdb"
+
 # More intuitive version of du in rust
 brew "dust"
 

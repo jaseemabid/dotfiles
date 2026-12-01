@@ -49,6 +49,11 @@ run = "plugin toggle-pane min-preview"
 desc = "Show or hide the preview pane"
 
 [[mgr.prepend_keymap]]
+on = "u"
+run = "seek -5"
+desc = "Scroll preview up (toggle DuckDB summary at the top)"
+
+[[mgr.prepend_keymap]]
 on  = "M"
 run = "plugin mount"
 
